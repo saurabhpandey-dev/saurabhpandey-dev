@@ -3,7 +3,7 @@
 <p align="center">
 MCA student @ Kashi Institute of Technology, Varanasi (AKTU) &nbsp;|&nbsp; Building toward DevOps & Cloud Engineering
 </p>
-https://saurabhpandey-dev.github.io/Portfolio_Landing_Page/
+
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
@@ -21,13 +21,12 @@ https://saurabhpandey-dev.github.io/Portfolio_Landing_Page/
 - 🛠️ Recently built an **AI Travel Planner** (client-side JS + Gemini API) as part of O-Level certification work
 - 📌 Also maintain **budget-app-python**, a personal finance tracker in Python
 - 🌱 Working toward a DevOps/Cloud Engineer role
-
 ---
 
 ### GitHub Stats
 
 <p align="center">
-<!-- <img src="https://streak-stats.demolab.com/?user=saurabhpandey-dev&hide_border=true" alt="Saurabh's GitHub streak" height="165"/> -->
+<img src="https://streak-stats.demolab.com/?user=saurabhpandey-dev&hide_border=true" alt="Saurabh's GitHub streak" height="165"/>
 </p>
 
 ---
