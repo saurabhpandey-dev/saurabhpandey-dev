@@ -2,10 +2,6 @@
 
 <p align="center">
 MCA student @ Kashi Institute of Technology, Varanasi (AKTU) &nbsp;|&nbsp; Building toward DevOps & Cloud Engineering
-
-<a href="YOUR_PORTFOLIO_LINK" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white" alt="Portfolio" />
-</a>
 </p>
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -13,6 +9,9 @@ MCA student @ Kashi Institute of Technology, Varanasi (AKTU) &nbsp;|&nbsp; Build
 <!-- <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" /> -->
 <!-- <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /> -->
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" /> 
+<a href="(https://saurabhpandey-dev.github.io/Portfolio_Landing_Page/)" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white" alt="Portfolio" />
+</a>
 </p>
 
 ---
