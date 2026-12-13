@@ -10,7 +10,7 @@ MCA student @ Kashi Institute of Technology, Varanasi (AKTU) &nbsp;|&nbsp; Build
 <!-- <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /> -->
 <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" /> 
 <a href="YOUR_PORTFOLIO_LINK" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=plastic&logo=About.me&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white" />
 </a>
 </a>
 </p>
