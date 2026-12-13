@@ -2,8 +2,11 @@
 
 <p align="center">
 MCA student @ Kashi Institute of Technology, Varanasi (AKTU) &nbsp;|&nbsp; Building toward DevOps & Cloud Engineering
-</p>
 
+<a href="YOUR_PORTFOLIO_LINK" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white" alt="Portfolio" />
+</a>
+</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
